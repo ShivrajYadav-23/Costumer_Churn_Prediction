@@ -68,7 +68,3 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Jupyter Notebook, Stre
    streamlit run app.py
    ```
 4. Enter customer details in the form and click **Predict Churn Risk**.
-
-## Author
-
-Shivraj Yadav — AI/ML Internship Assessment Submission
